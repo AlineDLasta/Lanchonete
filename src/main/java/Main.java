@@ -1,17 +1,16 @@
-package br.com.hotelbooking;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        Item item1 = new Item("Peixe", 35.99, 1);
+        Item item2 = new Item("Chocolate", 15.99, 2);
+        Item item3 = new Item("Banana", 10.00, 3);
+
+        Carrinho c = new Carrinho();
+
+        c.adicionarItem(item1);
+        c.adicionarItem(item2);
+        c.adicionarItem(item3);
+
+        c.calcularPreco(); 
     }
 }
